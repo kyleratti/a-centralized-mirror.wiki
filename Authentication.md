@@ -11,7 +11,7 @@ are you a mod of any/all of the above subreddits?
 ```
 
 # Authenticating your api requests
-Once you have your tokens, it's very simple to authenticate your requests with the api. Simply pass a key to your request called `auth` with child keys of `apiToken` and `botToken`, with their values set accordingly. Here's an example:
+Once you have your tokens, it's very simple to authenticate your requests with the api. Simply pass a key to the body of your request called `auth` with child keys of `apiToken` and `botToken`, with their values set accordingly. Here's an example:
 
 `POST /video/add`
 
