@@ -3,7 +3,7 @@ This wiki is only intended for developers wishing to use **a-mirror-bot** with t
 # Requests and responses
 All api requests and responses are done in json. HTTP status codes are used appropriately in responses to help developers handle errors.
 
-## Request payload
+## Request
 All requests should have a similar payload:
 
 ```json
@@ -19,14 +19,15 @@ All requests should have a similar payload:
 
 The `auth` key is consistent across all requests, but the `data` key will obviously change depending on the endpoint you're trying to hit.
 
-## Request Response
+## Response
 Like requests, all responses will have a very similar payload with exceptions listed on that request's wiki page.
 
 ```json
 {
     "status": {
-        "code": 200,
-        "message": "OK"
+        "status": 200,
+        "message": "OK",
+        "data": {}
     }
 }
 ```
