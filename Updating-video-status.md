@@ -21,7 +21,7 @@ The data key should include both `redditPostId` and `mirrorUrl` keys.
 ```json
 {
     "status": {
-        "code": 200,
+        "status": 200,
         "message": "OK"
     }
 }
@@ -48,7 +48,7 @@ The data key should include both `redditPostId` and `mirrorUrl` keys.
 ```json
 {
     "status": {
-        "code": 200,
+        "status": 200,
         "message": "OK"
     }
 }
