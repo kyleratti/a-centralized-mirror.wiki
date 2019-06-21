@@ -28,7 +28,7 @@ The data object should include both `redditPostId` and `mirrorUrl` keys.
 ```
 
 # Deleting
-The data key should include both `redditPostId` and `mirrorUrl` keys.
+The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
 `DELETE https://central.amirror.link/video/delete`
