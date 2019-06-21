@@ -1,4 +1,4 @@
-This api requires both an `api token` and a `bot token` to authenticate any requests against it. The payload beyond that depends on the request you are making.
+This api requires both an `api token` and a `bot token` to authenticate any requests against it. Auth tokens need to be provided with every request.
 
 # Getting tokens
 Please [contact the developer](https://reddit.com/message/compose/?to=Clutch_22&subject=a-mirror-bot%20-%20api%20access) if you would like tokens for your bot. Make sure to include the following information with your request:
