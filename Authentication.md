@@ -1,4 +1,4 @@
-This api requires both an `api token` and a `bot token` to authenticate any requests against it. Auth tokens need to be provided with every request.
+This api requires both an `API token` and a `bot token` to authenticate any requests against it. Auth tokens need to be provided with every request.
 
 # Getting tokens
 Please [contact the developer](https://reddit.com/message/compose/?to=Clutch_22&subject=a-mirror-bot%20-%20api%20access) if you would like tokens for your bot. Make sure to include the following information with your request:
@@ -10,7 +10,7 @@ active subreddits:
 are you a mod of any/all of the above subreddits?
 ```
 
-# Authenticating your api requests
+# Authenticating your API requests
 Once you have your tokens, it's very simple to authenticate your requests with the api. Simply pass a key to the body of your request called `auth` with child keys of `apiToken` and `botToken`, setting their values accordingly. Here's an example:
 
 `POST /video/update`
