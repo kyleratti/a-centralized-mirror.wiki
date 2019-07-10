@@ -4,7 +4,7 @@ Posting, updating, and removing links are all very simple transactions. Posting 
 The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
-`POST https://central.amirror.link/video/update`
+`POST https://central.amirror.link/mirroredvideos/update`
 
 ### Headers
 ```
@@ -35,7 +35,7 @@ X-ACM-Bot-Token: uniqueBotToken
 The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
-`DELETE https://central.amirror.link/video/delete`
+`DELETE https://central.amirror.link/mirroredvideos/delete`
 
 ### Headers
 ```
