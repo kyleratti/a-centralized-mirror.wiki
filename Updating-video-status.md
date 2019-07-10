@@ -5,12 +5,16 @@ The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
 `POST https://central.amirror.link/video/update`
+
+### Headers
+```
+X-ACM-API-TOKEN: uniqueApiToken
+X-ACM-BOT-TOKEN: uniqueBotToken
+```
+
+### Body
 ```json
 {
-    "auth": {
-        "apiToken": "a-unique-token",
-        "botToken": "a-unique-bot-token"
-    },
     "data": {
         "redditPostId": "90sb7z",
         "mirrorUrl": "https://mymirrorsite.com/90sb7z.html"
@@ -32,12 +36,16 @@ The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
 `DELETE https://central.amirror.link/video/delete`
+
+### Headers
+```
+X-ACM-API-TOKEN: uniqueApiToken
+X-ACM-BOT-TOKEN: uniqueBotToken
+```
+
+### Body
 ```json
 {
-    "auth": {
-        "apiToken": "a-unique-token",
-        "botToken": "a-unique-bot-token"
-    },
     "data": {
         "redditPostId": "90sb7z",
         "mirrorUrl": "https://mymirrorsite.com/90sb7z.html"
