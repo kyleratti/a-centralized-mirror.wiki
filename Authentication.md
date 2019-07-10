@@ -13,7 +13,7 @@ are you a mod of any/all of the above subreddits?
 # Authenticating your API requests
 Once you have your tokens, it's very simple to authenticate your requests with the API; simply provide two headers (`X-ACM-API-TOKEN` and `X-ACM-BOT-TOKEN`) with every request, setting their values accordingly. Here's an example:
 
-`POST /video/update`
+`POST https://central.amirror.link/video/update`
 
 ## Headers
 ```
