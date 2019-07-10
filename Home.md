@@ -1,17 +1,18 @@
 This wiki is only intended for developers wishing to use **a-mirror-bot** with their bot. If you're not a developer, you probably won't find much useful in here.
 
 # Requests and responses
-All api requests and responses are done in json. HTTP status codes are used appropriately in responses to help developers handle errors.
+All API requests and responses are done in JSON. HTTP status codes are used appropriately in responses to help developers handle errors.
 
 ## Request
-All requests should have a similar payload:
+All requests require authentication via the following headers:
+
+* `X-ACM-API-TOKEN`: string
+* `X-ACM-BOT-TOKEN`: string
+
+If you're submitting a `POST` request, you will need to provide a JSON payload in the body using the following structure:
 
 ```json
 {
-    "auth": {
-        "apiToken": "a-unique-token",
-        "botToken": "a-unique-bot-token"
-    },
     "data": {
     }
 }
@@ -33,4 +34,4 @@ Like requests, all responses will have a very similar payload with exceptions li
 ```
 
 # Endpoint location
-All api requests should be directed at `https://central.amirror.link`. Individual URL's and HTTP methods required to use them are listed in their appropriate sections in the wiki.
+All API requests should use `https://central.amirror.link/` as their base. Individual URL's and HTTP methods required to use them are listed in their appropriate sections in the wiki.
