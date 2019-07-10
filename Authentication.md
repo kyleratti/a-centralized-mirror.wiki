@@ -15,7 +15,7 @@ Once you have your tokens, it's very simple to authenticate your requests with t
 
 ## Example
 
-`POST https://central.amirror.link/video/update`
+`POST https://central.amirror.link/mirroredvideos/update`
 
 ### Headers
 ```
