@@ -11,7 +11,7 @@ are you a mod of any/all of the above subreddits?
 ```
 
 # Authenticating your API requests
-Once you have your tokens, it's very simple to authenticate your requests with the API; simply provide two headers (`X-ACM-API-TOKEN` and `X-ACM-BOT-TOKEN`) with every request, setting their values accordingly.
+Once you have your tokens, it's very simple to authenticate your requests with the API; simply provide two headers (`X-ACM-API-Token` and `X-ACM-Bot-Token`) with every request, setting their values accordingly.
 
 ## Example
 
@@ -19,8 +19,8 @@ Once you have your tokens, it's very simple to authenticate your requests with t
 
 ### Headers
 ```
-X-ACM-API-TOKEN: uniqueApiToken
-X-ACM-BOT-TOKEN: uniqueBotToken
+X-ACM-API-Token: uniqueApiToken
+X-ACM-Bot-Token: uniqueBotToken
 ```
 
 ### Body
