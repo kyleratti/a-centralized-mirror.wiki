@@ -1,7 +1,7 @@
-This api requires both an `API token` and a `bot token` to authenticate any requests against it. Auth tokens need to be provided with every request.
+This API requires both an `API token` and a `bot token` to authenticate any requests against it. Auth tokens need to be provided with every request.
 
 # Getting tokens
-Please [contact the developer](https://reddit.com/message/compose/?to=Clutch_22&subject=a-mirror-bot%20-%20api%20access) if you would like tokens for your bot. Make sure to include the following information with your request:
+Please [contact the developer](https://reddit.com/message/compose/?to=a-mirror-bot&subject=API%20Access) if you would like tokens for your bot. Make sure to include the following information with your request:
 
 ```
 bot username:
@@ -11,17 +11,19 @@ are you a mod of any/all of the above subreddits?
 ```
 
 # Authenticating your API requests
-Once you have your tokens, it's very simple to authenticate your requests with the api. Simply pass a key to the body of your request called `auth` with child keys of `apiToken` and `botToken`, setting their values accordingly. Here's an example:
+Once you have your tokens, it's very simple to authenticate your requests with the API; simply provide two headers (`X-ACM-API-TOKEN` and `X-ACM-BOT-TOKEN`) with every request, setting their values accordingly. Here's an example:
 
 `POST /video/update`
 
-Body:
+## Headers
+```
+X-ACM-API-TOKEN: uniqueApiToken
+X-ACM-BOT-TOKEN: uniqueBotToken
+```
+
+## Body
 ```json
 {
-    "auth": {
-        "apiToken": "a-unique-token",
-        "botToken": "a-unique-bot-token"
-    },
     "data": {
         "redditPostId": "90sb7z",
         "mirrorUrl": "https://mymirrorsite.com/90sb7z"
