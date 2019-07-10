@@ -8,8 +8,8 @@ The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ### Headers
 ```
-X-ACM-API-TOKEN: uniqueApiToken
-X-ACM-BOT-TOKEN: uniqueBotToken
+X-ACM-API-Token: uniqueApiToken
+X-ACM-Bot-Token: uniqueBotToken
 ```
 
 ### Body
@@ -39,8 +39,8 @@ The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ### Headers
 ```
-X-ACM-API-TOKEN: uniqueApiToken
-X-ACM-BOT-TOKEN: uniqueBotToken
+X-ACM-API-Token: uniqueApiToken
+X-ACM-Bot-Token: uniqueBotToken
 ```
 
 ### Body
