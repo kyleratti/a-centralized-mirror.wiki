@@ -4,7 +4,7 @@ Posting, updating, and removing links are all very simple transactions. Posting 
 The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
-`POST https://central.amirror.link/mirroredvideos/update`
+`POST https://api.amirror.link/mirroredvideos/update`
 
 ### Headers
 ```
