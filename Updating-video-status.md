@@ -35,7 +35,7 @@ X-ACM-Bot-Token: uniqueBotToken
 The data object should include both `redditPostId` and `mirrorUrl` keys.
 
 ## Request
-`DELETE https://central.amirror.link/mirroredvideos/delete`
+`DELETE https://api.amirror.link/mirroredvideos/delete`
 
 ### Headers
 ```
