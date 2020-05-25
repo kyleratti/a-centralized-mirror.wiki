@@ -1,18 +1,10 @@
-This API requires both an `API token` and a `bot token` to authenticate any requests against it. Auth tokens need to be provided with every request.
+This API requires two authentication tokens be provided in the headers of every request made against it.
 
-# Getting tokens
-Please [contact the developer](https://reddit.com/message/compose/?to=a-mirror-bot&subject=API%20Access) if you would like tokens for your bot. Make sure to include the following information with your request:
-
-```
-- bot username: 
-- developer username: 
-- contact e-mail: 
-- active subreddits: 
-- are you a mod of any/all of the above subreddits? 
-```
+# Getting Tokens
+Please see [Add Your Bot > Getting Access](https://github.com/kyleratti/a-centralized-mirror/wiki/Add-Your-Bot#getting-access) for details on getting the necessary authentication tokens.
 
 # Authenticating your API requests
-Once you have your tokens, it's very simple to authenticate your requests with the API; simply provide two headers (`X-ACM-API-Token` and `X-ACM-Bot-Token`) with every request, setting their values accordingly.
+Once you have your tokens, it's very simple to authenticate your requests with the API: provide two headers (`X-ACM-API-Token` and `X-ACM-Bot-Token`) with every request.
 
 ## Example
 
