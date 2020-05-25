@@ -28,10 +28,10 @@ Like requests, all responses will have a very similar payload with exceptions li
     "status": {
         "status": 200,
         "message": "OK",
-        "data": {}
-    }
+    },
+    "data": {}
 }
 ```
 
 # Endpoint location
-All API requests should use `https://central.amirror.link/` as their base. Individual URL's and HTTP methods required to use them are listed in their appropriate sections in the wiki.
+All API requests should use `https://api.amirror.link/` as their base. Individual URL's and HTTP methods required to use them are listed in their appropriate sections in the wiki.
