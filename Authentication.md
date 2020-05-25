@@ -4,10 +4,11 @@ This API requires both an `API token` and a `bot token` to authenticate any requ
 Please [contact the developer](https://reddit.com/message/compose/?to=a-mirror-bot&subject=API%20Access) if you would like tokens for your bot. Make sure to include the following information with your request:
 
 ```
-bot username:
-developer:
-active subreddits:
-are you a mod of any/all of the above subreddits?
+- bot username: 
+- developer username: 
+- contact e-mail: 
+- active subreddits: 
+- are you a mod of any/all of the above subreddits? 
 ```
 
 # Authenticating your API requests
