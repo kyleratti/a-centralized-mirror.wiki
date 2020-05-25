@@ -28,7 +28,7 @@ X-ACM-Bot-Token: uniqueBotToken
 {
     "data": {
         "redditPostId": "90sb7z",
-        "mirrorUrl": "https://mymirrorsite.com/90sb7z"
+        "url": "https://mymirrorsite.com/90sb7z"
     }
 }
 ```
