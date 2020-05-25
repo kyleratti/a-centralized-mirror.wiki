@@ -1,7 +1,7 @@
 Posting, updating, and removing links are all very simple transactions. Posting and updating are combined into one action (**a-mirror-bot** will decide which to do automatically).
 
 # Posting/Updating
-The data object should include both `redditPostId` and `url` keys.
+The data object should include both `redditPostId` and `url` properties.
 
 ## Request
 `POST https://api.amirror.link/mirroredvideos/update`
