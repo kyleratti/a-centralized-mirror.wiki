@@ -8,7 +8,7 @@ All interaction with this service is performed through a REST API. If you are lo
 - Parse HTTP staus codes and JSON responses
 
 ## Getting Access
-Please [open an issue](https://github.com/kyleratti/a-centralized-mirror/issues/new?assignees=kyleratti&labels=api+access&template=api-access.md&title=) to receive your API access tokens!
+Please [join our Discord server](https://discord.gg/Vx4WYGbuJ6) to request access.
 
 ## Testing
 The easiest way to test integration with this service is to make use of the [/r/testingground4bots](https://www.reddit.com/r/testingground4bots/) subreddit. There is no separate API for testing purposes at this time.
