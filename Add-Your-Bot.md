@@ -7,8 +7,12 @@ All interaction with this service is performed through a REST API. If you are lo
 - Set headers on each request for authentication
 - Parse HTTP staus codes and JSON responses
 
-## Getting Access
-Please [join our Discord server](https://discord.gg/Vx4WYGbuJ6) to request access.
+## API Documentation
+
+The OpenAPI documentation can be found at https://amirror.link/docs.
+
+## Getting Access to the API
+Please [join our Discord server](https://discord.gg/Vx4WYGbuJ6) to request access to the API.
 
 ## Testing
 The easiest way to test integration with this service is to make use of the [/r/testingground4bots](https://www.reddit.com/r/testingground4bots/) subreddit. There is no separate API for testing purposes at this time.
